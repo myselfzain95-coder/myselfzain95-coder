@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi there! I'm Muhammad Zain👋
 
-<!--
-**myselfzain95-coder/myselfzain95-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**About Me**
+I'm a student currently learning FastAPI and backend web development with Python.
+I enjoy building APIs and exploring how modern web backends work.
 
-Here are some ideas to get you started:
+🌱**Currently Learning**
+- FastAPI basics and project structure
+- REST API design and best practices
+- Python async programming
+- Database integration with SQLAlchemy
+- Authentication with JWT and OAuth2
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ **Tech Stack**
+- Language: Python
+- Framework: FastAPI
+- Database: PostgreSQL / SQLite
+- Tools: Git, Postman, VS Code
+
+📂 **Projects**
+- Coming soon... (Building my first FastAPI project)
+
+📫 **Connect with Me**
+💼 LinkedIn: https://www.linkedin.com/in/muhammad-zain-2a6279351?utm_source=share_via&utm_content=profile&utm_medium=member_android
+📧  Email: myselfzain95@gmail.com
+
+⭐ Always learning, always building!
